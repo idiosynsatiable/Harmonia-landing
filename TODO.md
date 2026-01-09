@@ -20,7 +20,7 @@
 - [x] Update footer with required disclaimers
 
 ## Deployment
-- [ ] Test locally
-- [ ] Commit and push to GitHub
+- [x] Test locally
+- [x] Commit and push to GitHub
 - [ ] Verify Vercel deployment
 - [ ] Final review
