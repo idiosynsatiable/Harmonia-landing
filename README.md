@@ -87,3 +87,7 @@ See `DEPLOYMENT_GUIDE.md` for detailed instructions.
 **Transform your consciousness with Harmonia.** 🕉️💜
 
 *"Sound is the bridge between the physical and spiritual. Let Harmonia guide your journey."*
+
+## License
+
+MIT — see [LICENSE](LICENSE)
